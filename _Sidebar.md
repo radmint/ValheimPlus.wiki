@@ -1,0 +1,3 @@
+- [Configuration](#configuration)
+- [Documentation](#documentation)
+   - [Advanced Building Mode](#advanced-building-mode)
